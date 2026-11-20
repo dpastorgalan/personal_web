@@ -106,29 +106,37 @@ By University of Salamanca. Certificate: May, 2011
 - 2021-2024		[Rafael Guerrero Roel](/project/2021-Rafa/)
 - 2019-2021	[Ariuntsegtseg Ganbat](/project/2019-Ari/)
 
-## **Grants** (TOTAL ~ € 5,840,000) :moneybag:
+## **Grants as Principal investigator and fellowships** (PI of €2,119,300; TOTAL M€5) :moneybag:
 ***
 - 2024 **MSCA-DN** "Understanding the formation, movement, and host-rock interaction of upper crustal aqueous fluids on Earth,
 from rock grain to tectonic plate scales (ForMovFluid)" **[Patrick Meere, coordinator; Co-PIs: Barbara Kleine-Marshall, Johannes Wiest, Paul Gordon, and Daniel Pastor-Galán]** *[k€ 4093.4016]* *[PI of k€ 1242.036]*
 - 2022 [PI] **Beca Leonardo, BBVA** “Campo geomagnético, tectónica y orígenes de la vida: ¿qué ocurrió hace entre 575 y 530 millones de años?” *[k€ 37]*
 - 2022 [PI] **Proyectos Generación Conocimiento, AgeInves** PID2021-128801NA-I00 "Tectonic erosion through KInematics from TEstimonials of SUbduction in Northeast Eurasia (KITSUNE). *[90.75 k€]*
 - 2021 [PI] **Ramón y Cajal Fellowship** RYC2019-028244-I *[k€ 300]*
-- 2021 **Kakenhi Grant-in-Aid, JSPS** JP21379588: 含水マントルウェッジ流体の化学組成と化学的性質：高圧実験併用型の地質試料解析 *[Co-PI with Tatsuki Tsujimori, G¥ 14.4, ~110 k€]*
 - 2020 [PI] **Joint Research Grant, CNEAS, Tohoku University** 東北日本とロシア極東の地質の連続性：東北地方の中古生界地質からの視点 *[K¥ 500, ~k€ 4]*
 - 2019 [PI] **Joint Research Grant, CNEAS, Tohoku University** Tsunami Earthquakes facing their cause: tectonic erosion and subduction dynamics *[K¥ 400, ~3.5 k€]*
+- 2019 [PI] **FRIS Fellowship** Includes an assitant professorship and a grant of *[K¥ 5000, ~k€ 40]* 
 - 2017 [PI] **Ensemble Grant Tohoku University** 400 M.yr. of tectonic erosion in Japan. *[k€ 6]*
-- 2017  **Irish Centre for Research in Applied Geosciences** (R17390: A provenance study to characterise the contribution of axial drainage systems to the deposition of Mesozoic sandstone reservoirs in the North Celtic Sea and St. Georges Channel Basins, offshore south east Ireland.) *[Co-Pi with Patrick Meere, k€ 155]*
-- 2016   **National Museum of Nature and Science, Tokyo.** Franciscan “knocker” revisited: Reevaluation of regional distribution of high-grade tectonic blocks in California. *[PI Tatsuki Tsujimori k€ 8]*
 - 2016   **JSPS “Tokubetsu Kenkyuin Shorei-hi” (Grant-in-aid)** Tectonic reconstruction of the Interface between Panthalassa and Paleotethys oceans *[PI, 21k€]*
-- 2016   **JSPS Postdoctoral Fellowship for Overseas Researchers (Standard)** *[PI, k€ 100]*
-- 2014   **Spanish national science research project** “ODRE III” (Oroclines Delamination Relationships and Effects) *[PI Gabriel Gutiérrez-Alonso, k€ 100]*
-- 2013   **Irish Petroleum Infrastructure Programme** (R15389: Tracing Sediment Pathways From Onshore Southern Ireland To The Southern Porcupine Basin)  *Co-PI with Patrick Meere [k€ 460]*
+- 2016  [PI] **JSPS Postdoctoral Fellowship for Overseas Researchers (Standard)** *[PI, k€ 100]*
 - 2013  **ISES postdoctoral fellowship**, Fort Hoofddijk, University of Utrecht, *Co-PI with Cor Langereis [k€ 200]*
-- 2011   **Universidad de Salamanca visiting stay fellowship** in St. Francis Xavier University (Antigonish, Canada). 7 weeks. *[k€ 0.8]*
-- 2010   **Spanish Ministry of Education visiting stay fellowship** in Frankfurt (Germany). 13 weeks. *[k€ 4.85]*
-- 2009   **Spanish national science research project** “ODRE II” (Oroclines Delamination Relationships and Effects)- *PI Gabriel Gutiérrez-Alonso [k€ 103]*
+- 2011  **Universidad de Salamanca visiting stay fellowship** in St. Francis Xavier University (Antigonish, Canada). 7 weeks. *[k€ 0.8]*
+- 2010  **Spanish Ministry of Education visiting stay fellowship** in Frankfurt (Germany). 13 weeks. *[k€ 4.85]*
 - 2008  **Junta de Castilla León and European social fund PhD fellowship.** 4 year. *[k€ 62.4]*
-- 2007   **Spanish Ministry of Education and Science Departamental collaboration fellowship** *[k€ 2,5]*
+- 2007  **Spanish Ministry of Education and Science Departamental collaboration fellowship** *[k€ 2,5]*
+
+## **Grants as coinvestigator** (TOTAL ~ € 697,500)
+***
+- 2021 **Kakenhi Grant-in-Aid, JSPS** JP21379588: 含水マントルウェッジ流体の化学組成と化学的性質：高圧実験併用型の地質試料解析 *[PI Tatsuki Tsujimori, G¥ 14.4, ~110 k€]*
+- 2017  **Irish Centre for Research in Applied Geosciences** (R17390: A provenance study to characterise the contribution of axial drainage systems to the deposition of Mesozoic sandstone reservoirs in the North Celtic Sea and St. Georges Channel Basins, offshore south east Ireland.) *[PI Patrick Meere, k€ 155]*
+- 2016   **National Museum of Nature and Science, Tokyo.** Franciscan “knocker” revisited: Reevaluation of regional distribution of high-grade tectonic blocks in California. *[PI Tatsuki Tsujimori k€ 8]*
+- 2014   **Spanish national science research project** “ODRE III” (Oroclines Delamination Relationships and Effects) *[PI Gabriel Gutiérrez-Alonso, k€ 100]*
+- 2013   **Irish Petroleum Infrastructure Programme** (R15389: Tracing Sediment Pathways From Onshore Southern Ireland To The Southern Porcupine Basin)  *[PI Patrick Meere k€ 460]*
+- 2009  **Spanish national science research project** “ODRE II” (Oroclines Delamination Relationships and Effects)- *PI Gabriel Gutiérrez-Alonso [k€ 103]*
+
+## **IODP Expeditions**
+***
+- 2026 **IODP 504S** "The Volcanic Ash Record from the Ontong Java Plateau: testing models of subduction reversal and wind transport in the western equatorial Pacific" *[PIs Robert Musgrave and Ann Dunlea]* *[k€ 300k]* **Role: Lead Paleomagnetist**
 
 ## **Awards** :trophy:
 ***
@@ -174,6 +182,7 @@ A free online event where school students get to meet and interact with geoscien
 - 2018-05-10 - [Interview at the COPE radio (Spanish)](http://www.cope.es/audios/herrera-cope/entrevista-geologo-daniel-pastor_495857) [{Audio Download}](/media/2018-05-10-COPE.mp3)
 
 ### Daniel Pastor-Galán on the papers :newspaper:
+- 2026-11-04 - [Interview on Dhungana and Flament's Nature Paper](https://www.eldiario.es/sociedad/resuelven-misterio-gran-discordancia-faltan-200-millones-anos-registro-geologico_1_13636228.html)
 - 2026-08-03 - [EOS Career Issue August 2026](https://eos.org/features/daniel-pastor-galan-studying-ancient-earth-with-a-little-help-from-his-friends)
 - 2025-05-29 - [Press note on GSA Bulletin paper - Sigma journal, BBVA foundation](https://www.redleonardo.es/noticias/daniel-pastor-galan-historia-geologica-iran-350-m)
 - 2024-11-03 - [Editorial comment on Justin Tonti-Filippinni's paper](https://eos.org/editor-highlights/gad-is-enough)
